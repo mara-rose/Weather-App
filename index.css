@@ -26,6 +26,7 @@ img {
   padding-left: 5px;
   height: 30px;
   width: 250px;
+  font-family: "Montserrat";
   border-radius: 10px;
   border: 2px solid rgb(173, 173, 187);
 }
@@ -58,4 +59,16 @@ img {
 }
 .count {
   font-size: 15px;
+}
+.weather {
+  display: none;
+}
+.weather.visible {
+  display: block;
+}
+.error {
+  display: none;
+}
+.error.visible {
+  display: block;
 }
